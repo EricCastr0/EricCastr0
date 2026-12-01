@@ -2,7 +2,7 @@
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Eric%20Castro&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Desenvolvedor%20de%20Software&descSize=22&descAlignY=58&animation=fadeIn" width="100%" alt="Banner Eric Castro" />
 <a href="https://github.com/EricCastr0">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Aplica%C3%A7%C3%B5es+Web+%7C+APIs+%7C+Automa%C3%A7%C3%A3o;Integra%C3%A7%C3%A3o+de+sistemas+e+bancos+de+dados;Software+pr%C3%A1tico+que+resolve+problemas+reais" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Aplica%C3%A7%C3%B5es+Web+%7C+APIs+%7C+Automa%C3%A7%C3%A3o;Integra%C3%A7%C3%A3o+de+sistemas+e+bancos+de+dados;Software+pr%C3%A1tico+que+resolve+problemas+reais" alt="Typing SVG" />
 </a>
 <br/>
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Eric%20Castro-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eric-castro-silva/)
